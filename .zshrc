@@ -266,11 +266,9 @@ if (( $+commands[gh] )); then
     unset _github_mcp_token
 fi
 
-# Claude Code through the local Kookeey HTTP proxy
+# Claude Code: the local Kookeey HTTP proxy (127.0.0.1:10013) is set via the
+# "env" block in ~/.claude/settings.json, so no wrapper alias is needed.
 alias cc='claude'
-
-# Claude with proxy settings
-alias claude='HTTPS_PROXY=http://127.0.0.1:10013 HTTP_PROXY=http://127.0.0.1:10013 claude'
 
 # Codex routed through the same local proxy
 alias codex-proxy='http_proxy=http://localhost:1080 https_proxy=http://localhost:1080 codex'
